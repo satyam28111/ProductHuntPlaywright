@@ -1,0 +1,21 @@
+{
+  "name": "producthunt-qa-suite",
+  "version": "1.0.0",
+  "description": "QA Automated Test Suite for Product Hunt — Playwright E2E + Bun GraphQL API tests",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test:e2e": "playwright test",
+    "test:e2e:headed": "playwright test --headed",
+    "test:e2e:report": "playwright show-report",
+    "test:api": "bun test tests/api",
+    "test:all": "bun run test:api && bun run test:e2e"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/bun": "latest",
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.3"
+  }
+}

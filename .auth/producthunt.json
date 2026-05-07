@@ -1,0 +1,109 @@
+{
+  "cookies": [
+    {
+      "name": "cf_clearance",
+      "value": "1RFXe.uOFKk13xG6eqLfWFi67zFH58RpXI4UnvfVoao-1778131318-1.2.1.1-Usxr1M.HqiErah5zsYFOtVfGo6.evgm98NRVoBNCPQqt7O2BwiEkPunObbrJjVgbrgDGKU1ZfIeWftVjxmRQd3xLVrGw_KgjNHrsiEXmQVu4sAh6igjRJatrNVmDP4z3R46e200waPg0wcHbB67i1FsaihS35o2J8DJOC7378bfr7vkrKTPZi6e.997THKULla_g9gcmRZbkmoNFw6AuIjnNlCuBcDjRkpYSJNbss9wMsPi_4JUmtgKP.UCh1BScyrk9uGHt8zA1bKXBPulW1YVU1EjvYXe0slSkHmY.PvBSHF_tqI_vFyNor.hUDk5VDxvN_MQgpYQLE8MyQYvR5g",
+      "domain": ".producthunt.com",
+      "path": "/",
+      "expires": 1809667319.019013,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://producthunt.com",
+      "_crHasCrossSiteAncestor": false
+    },
+    {
+      "name": "ajs_anonymous_id",
+      "value": "12688b5e-8a28-4bcc-a6df-e1bf25bcd310",
+      "domain": ".producthunt.com",
+      "path": "/",
+      "expires": 1809667320,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "first_visit",
+      "value": "1778131319",
+      "domain": ".producthunt.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "first_referer",
+      "value": "",
+      "domain": ".producthunt.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_WZ46833KH9",
+      "value": "GS2.1.s1778131319$o1$g0$t1778131319$j60$l0$h0",
+      "domain": ".producthunt.com",
+      "path": "/",
+      "expires": 1812691319.691011,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.1089375981.1778131320",
+      "domain": ".producthunt.com",
+      "path": "/",
+      "expires": 1812691319.691653,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__cf_bm",
+      "value": "lawKopIgaQn2Q72bx4yGbZZRoa0DQNf7.y1_CQQQhEw-1778131319.7433553-1.0.1.1-CpYS7B8fD6TxDNkxqVqHTjb72VaDL3NS8sgBonsw.A8lN8WdoH2ifbBf9x8HJfpM6fB45BA8J6eiTUZ1avtpI8dFh_W0whlTaefZ4nmgf_vZ0g4NeZW8DAEziACQeXkq",
+      "domain": ".producthunt.com",
+      "path": "/",
+      "expires": 1778133119.912255,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "g_state",
+      "value": "{\"i_l\":0,\"i_ll\":1778131319958,\"i_b\":\"gemUcSjsjbJUgoMD3C85fxBgz6uJ+r3LQ8g5UaD2L/U\",\"i_e\":{\"enable_itp_optimization\":0},\"i_et\":1778131319952}",
+      "domain": "www.producthunt.com",
+      "path": "/",
+      "expires": 1793683319,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://www.producthunt.com",
+      "localStorage": [
+        {
+          "name": "user-session",
+          "value": "{\"uuid\":\"9a06ad8b-01e8-4f4f-ab47-437aaff31ff6\",\"expiresAt\":1778134920812}"
+        },
+        {
+          "name": "ajs_user_id",
+          "value": "null"
+        },
+        {
+          "name": "ajs_user_traits",
+          "value": "{\"user_session_id\":\"9a06ad8b-01e8-4f4f-ab47-437aaff31ff6\"}"
+        },
+        {
+          "name": "ajs_anonymous_id",
+          "value": "\"12688b5e-8a28-4bcc-a6df-e1bf25bcd310\""
+        }
+      ]
+    }
+  ]
+}
